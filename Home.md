@@ -18,4 +18,4 @@ sudo yum install ./ukmcl-(version-downloaded)-redhat_x64.rpm -y
 cd (your download directory)
 sudo apt install ./ukmcl-(version-downloaded)-linux_x64.deb -y
 ```
-- If you aren't on either of these, please download the [AppImage](https://github.com/TheUnknownGroup/UKMCL/releases/latest
+- If you aren't on either of these, please download the [AppImage](https://github.com/TheUnknownGroup/UKMCL/releases/latest)
